@@ -3,6 +3,8 @@
 > **轻量、现代、专一的 Windows 原生桌面相框 / 贴图小组件。**  
 > 绿色单文件（约 `150 KB`），零第三方依赖、免安装即开即用，让喜欢的插画、照片与 GIF 动图自然融入你的日常桌面。
 
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/4524d730-97e8-46d5-bb44-1f167c96f1f3" />
+
 ---
 
 ## 为什么做这款软件？
